@@ -69,25 +69,26 @@ The modeling notebook runs an 11-step analysis pipeline:
 
 ## Generated Outputs (`results.zip`)
 
-Running the notebook produces 17 files (10 CSV tables, 6 high-resolution PNG charts, and 1 plain-text summary) inside cancer_project/results/:
-• Tables (.csv):
-	• 1_model_scorecard.csv — Test-set ROC AUC and performance metrics for all three models
-	• 2_four_groups.csv — Actual vs. predicted cancer prevalence across the four risk groups
-	• 3_detailed_combinations.csv — Granular subgroup breakdown (n >= 30) across habit scores and family history
-	• 4_by_relatives.csv — Risk progression by number of relatives with cancer
-	• 5_what_if_woman_age55.csv & 5_what_if_man_age55.csv — Standardized age-55 counterfactual risk tables
-	• 6_factor_importance.csv — Permutation feature importance rankings
-	• 7_logistic_odds_ratios.csv — Interpretable odds multipliers from Logistic Regression
-	• 8_risk_level_check.csv — Validation of baseline survey risk tiers
-	• 9_experiment2_scorecard.csv & 10_experiment2_what_if.csv — Multi-year habit-only validation results
-• Visualizations (.png) & Summary (.txt):
-	• chart1_four_groups_actual_vs_models.png — Actual survey rates vs. model predictions by group
-	• chart2_four_groups_same_age.png — Age-55 standardized risk comparison across the four groups
-	• chart3_what_if_simulation.png — Age-55 woman and man what-if risk comparison
-	• chart4_factor_importance.png — Feature importance bar chart
-	• chart5_decision_tree.png — Visual decision rules for the top 3 levels of the Decision Tree
-	• chart6_risk_level_check.png — Baseline risk tier calibration plot
-	• summary.txt — Automated plain-text summary of key metrics and findings
+Running the notebook produces **17 files** (10 CSV tables, 6 high-resolution PNG charts, and 1 plain-text summary) inside `cancer_project/results/`:
+
+- **Tables (`.csv`):**
+  - `1_model_scorecard.csv` — Test-set ROC AUC and performance metrics for all three models
+  - `2_four_groups.csv` — Actual vs. predicted cancer prevalence across the four risk groups
+  - `3_detailed_combinations.csv` — Granular subgroup breakdown (`n >= 30`) across habit scores and family history
+  - `4_by_relatives.csv` — Risk progression by number of relatives with cancer
+  - `5_what_if_woman_age55.csv` & `5_what_if_man_age55.csv` — Standardized age-55 counterfactual risk tables
+  - `6_factor_importance.csv` — Permutation feature importance rankings
+  - `7_logistic_odds_ratios.csv` — Interpretable odds multipliers from Logistic Regression
+  - `8_risk_level_check.csv` — Validation of baseline survey risk tiers
+  - `9_experiment2_scorecard.csv` & `10_experiment2_what_if.csv` — Multi-year habit-only validation results
+- **Visualizations (`.png`) & Summary (`.txt`):**
+  - `chart1_four_groups_actual_vs_models.png` — Actual survey rates vs. model predictions by group
+  - `chart2_four_groups_same_age.png` — Age-55 standardized risk comparison across the four groups
+  - `chart3_what_if_simulation.png` — Age-55 woman and man what-if risk comparison
+  - `chart4_factor_importance.png` — Feature importance bar chart
+  - `chart5_decision_tree.png` — Visual decision rules for the top 3 levels of the Decision Tree
+  - `chart6_risk_level_check.png` — Baseline risk tier calibration plot
+  - `summary.txt` — Automated plain-text summary of key metrics and findings
 ---
 
 ## Key Caveats & Disclaimer
