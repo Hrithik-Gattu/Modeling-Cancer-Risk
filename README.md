@@ -10,10 +10,11 @@ This project uses real adult health survey data from the CDC (National Health In
 
 ```text
 Modeling-Cancer-Risk/
-├── cancer_risk_dataset.zip   # Cleaned CDC survey dataset used by the notebook
-├── results.zip               # Generated charts, CSV tables, and summary.txt
-├── raw_data/                 # Source CDC survey files
-└── README.md                 # Project overview and instructions
+├── cancer_risk_model_github.ipynb   # Main 11-step ML notebook
+├── cancer_risk_dataset.zip          # Cleaned CDC survey data
+├── results.zip                      # Charts, tables, and summary
+├── raw_data/                        # Original survey files
+└── README.md                        # Project guide
 ```
 
 ---
@@ -41,11 +42,9 @@ The modeling notebook runs an 11-step analysis pipeline:
 
 ## Quick Start (Google Colab)
 
-1. Open the modeling notebook in **Google Colab**.
-2. Confirm `GITHUB_URL` in **Step 1** points to `https://github.com/Hrithik-Gattu/Modeling-Cancer-Risk.git`.
-3. Click **`Runtime` -> `Run all`** (takes ~2–5 minutes).
-4. Use the interactive sliders in **Step 8** to test custom profiles.
-5. Download `results.zip` at the end of the run to access all high-resolution charts and summary tables.
+1. Click the badge above to open cancer_risk_model_github.ipynb in Colab.
+2. Verify the repository URL in Step 1, then select Runtime > Run all.
+3. Test custom profiles with the interactive widgets and download your output bundle.
 
 ---
 
