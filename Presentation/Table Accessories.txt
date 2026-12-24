@@ -1,0 +1,9 @@
+Table Accessories: 
+
+Keep the printed copies of 
+
+1. How We Built the US Cancer Risk Dataset
+2. Project FAQs
+3. Project Glossary
+
+and live Google Colab interactive risk simulator ready on the table for judges.
